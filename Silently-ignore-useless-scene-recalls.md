@@ -1,0 +1,1 @@
+v1.0.99 adds a check if a scene button is pressed but makes no changes, it is silently ignored.
