@@ -1,0 +1,4 @@
+Version 1.0.98 reorganises the scene functionality to be accessible by right-clicking rather than a set of footer buttons.
+It also includes some improvements in the GUI, to make it clearer which is the last run scene (gold) separately from the scene button being edited.
+
+It also introduces the concept of a second-click on the Solo button which turns it red. Red solo'd channels ignore any scene changes and are effectively locked from being overwritten. This could be useful for example for the house lights which you might want to be always on regardless of scene selection - perhaps during rehearsals.
