@@ -1,0 +1,1 @@
+I have been doing some work on the sequence engine. It now has a shiny GUI editor, plus the ability to change a scene to a sequence, and a sequence to a scene. Lush!
